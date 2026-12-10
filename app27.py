@@ -3348,7 +3348,11 @@ def landing_page():
         "<div class='prism-framework-arrow'>&#8594;</div>"
         "<div class='prism-framework-box'>"
         "<strong>Weight consolidation</strong>"
-        "<span class='sub'>Generalised power mean consolidation (GPM)</span></div>"
+        "<span class='sub'>Generalised power mean consolidation (GPMC)</span></div>"
+        "<div class='prism-framework-arrow'>&#8594;</div>"
+        "<div class='prism-framework-box'>"
+        "<strong>GPMC configuration selection</strong>"
+        "<span class='sub'>Reference p* by minimum mean Hellinger distance</span></div>"
         "<div class='prism-framework-arrow'>&#8594;</div>"
         "<div class='prism-framework-box'>"
         "<strong>MCDM aggregation</strong>"
@@ -3384,7 +3388,7 @@ def landing_page():
     workflow = [
         ("1", "Define", "Alternatives, categories, indicators"),
         ("2", "Process", "MEREC, N2, category scores"),
-        ("3", "Aggregate", "GPM weights, MCDM, PSI ranking"),
+        ("3", "Aggregate", "GPMC weights, p* selection, MCDM, PSI ranking"),
         ("4", "Verify", "Sensitivity and uncertainty analysis"),
         ("5", "Report & decide", "Decision support and Excel export"),
     ]
@@ -3408,7 +3412,8 @@ def landing_page():
         "for the comparative sustainability assessment of manufacturing "
         "alternatives. It combines intra-category weighting through MEREC, "
         "inter-category weighting and consolidation via Generalised Power Mean "
-        "Consolidation (GPM), and multi-method MCDM aggregation producing a final "
+        "Consolidation (GPMC) with configuration selection of the reference power "
+        "parameter p*, and multi-method MCDM aggregation producing a final "
         "compromise ranking through the Performance Stability Index (PSI)."
         "</p>"
         "<p class='prism-about-body'>"
